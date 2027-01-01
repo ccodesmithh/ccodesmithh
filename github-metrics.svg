@@ -43,7 +43,7 @@
                                     <rect class="day" x="150" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
                                     <rect class="day" x="165" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
                                     <rect class="day" x="180" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
-                                    <rect class="day" x="195" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
+                                    <rect class="day" x="195" y="0" width="11" height="11" fill="#30a14e" rx="2" ry="2"/>
                                 </g>
                             </svg>
                         </div>
@@ -114,12 +114,12 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="136.31778485942053" height="8" fill="#f7523f"/>
-                    <rect mask="url(#languages-bar)" x="136.31778485942053" y="0" width="92.94338525361233" height="8" fill="#4F5D95"/>
-                    <rect mask="url(#languages-bar)" x="229.26117011303288" y="0" width="91.00444188895649" height="8" fill="#A97BFF"/>
-                    <rect mask="url(#languages-bar)" x="320.2656120019894" y="0" width="53.39832151481028" height="8" fill="#663399"/>
-                    <rect mask="url(#languages-bar)" x="373.66393351679966" y="0" width="52.771158611145864" height="8" fill="#7355dd"/>
-                    <rect mask="url(#languages-bar)" x="426.4350921279455" y="0" width="33.56490787205449" height="8" fill="#5686a5"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="133.82213271263964" height="8" fill="#f7523f"/>
+                    <rect mask="url(#languages-bar)" x="133.82213271263964" y="0" width="97.75986677868829" height="8" fill="#A97BFF"/>
+                    <rect mask="url(#languages-bar)" x="231.58199949132796" y="0" width="91.24181447782203" height="8" fill="#4F5D95"/>
+                    <rect mask="url(#languages-bar)" x="322.82381396914997" y="0" width="52.42072614190746" height="8" fill="#663399"/>
+                    <rect mask="url(#languages-bar)" x="375.24454011105746" y="0" width="51.80504508889464" height="8" fill="#7355dd"/>
+                    <rect mask="url(#languages-bar)" x="427.0495851999521" y="0" width="32.95041480004793" height="8" fill="#5686a5"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -131,18 +131,18 @@
                                 Blade
                             </div>
                             <small>
-                                <div>29.63%</div>
+                                <div>29.09%</div>
                             </small>
                         </div>
                         <div class="field language details">
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#A97BFF" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                    <path fill="#4F5D95" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
-                                Kotlin
+                                PHP
                             </div>
                             <small>
-                                <div>19.78%</div>
+                                <div>19.84%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -153,7 +153,7 @@
                                 C#
                             </div>
                             <small>
-                                <div>11.47%</div>
+                                <div>11.26%</div>
                             </small>
                         </div>
                     </section>
@@ -161,12 +161,12 @@
                         <div class="field language details">
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#4F5D95" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                    <path fill="#A97BFF" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
-                                PHP
+                                Kotlin
                             </div>
                             <small>
-                                <div>20.21%</div>
+                                <div>21.25%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -177,7 +177,7 @@
                                 CSS
                             </div>
                             <small>
-                                <div>11.61%</div>
+                                <div>11.4%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -188,7 +188,7 @@
                                 GLSL
                             </div>
                             <small>
-                                <div>7.3%</div>
+                                <div>7.16%</div>
                             </small>
                         </div>
                     </section>
